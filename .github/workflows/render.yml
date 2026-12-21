@@ -1,0 +1,43 @@
+name: Render Casefile Project
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Folder name inside projects/ (e.g. maura-murray-2004)"
+        required: true
+        default: "maura-murray-2004"
+      composition:
+        description: "Remotion composition ID (e.g. MauraMurray)"
+        required: true
+        default: "MauraMurray"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/${{ inputs.project }}
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Type-check
+        run: npm run build
+
+      - name: Render video
+        run: npx remotion render src/index.ts ${{ inputs.composition }} out/output.mp4 --codec h264
+
+      - name: Upload rendered MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.project }}-render
+          path: projects/${{ inputs.project }}/out/output.mp4
