@@ -36,8 +36,8 @@ export interface BeatMetaTile {
 
 export interface BeatMotion {
   preset: "archivalKenBurns" | "clippingReveal" | "evidencePulse";
-  zoomStart: number;
-  zoomEnd: number;
+  zoomStart?: number;
+  zoomEnd?: number;
   panX?: number;
   panY?: number;
   highlightStartOffset?: number;
@@ -306,7 +306,7 @@ const BeatView: React.FC<{ beat: BeatSpec; caseHeader: string }> = ({
     interpolate(
       frame,
       [0, duration],
-      [beat.motion.zoomStart, beat.motion.zoomEnd],
+      [beat.motion.zoomStart ?? 1, beat.motion.zoomEnd ?? 1],
       {
         extrapolateLeft: "clamp",
         extrapolateRight: "clamp",
