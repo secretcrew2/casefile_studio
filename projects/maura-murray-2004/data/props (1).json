@@ -1,0 +1,109 @@
+{
+  "project": "maura-murray-2004",
+  "caseHeader": "CASE #2004-NH // HAVERHILL",
+  "fps": 30,
+  "durationFrames": 1730,
+  "audioFile": "voiceover.wav",
+  "wordsFile": "words.json",
+  "sanitizationApplied": {
+    "Mara": "Maura",
+    "self -service": "cell service",
+    "Black": "black"
+  },
+  "captionDictionary": {
+    "MARA": "Maura",
+    "MAURA": "Maura Murray",
+    "HAVERHILL": "Haverhill",
+    "ATWOOD": "Butch Atwood",
+    "ROUTE 112": "Route 112",
+    "SATURN": "1996 Saturn",
+    "FRANZIA": "Franzia"
+  },
+  "beats": [
+    {
+      "id": "paradox_hook",
+      "startFrame": 0,
+      "endFrame": 282,
+      "type": "atmosphere_img",
+      "asset": "route_112_winter_night.jpg",
+      "stampText": "SUSPICIOUS",
+      "metaTiles": [
+        { "label": "WINDOW", "value": "19 MINUTES" }
+      ],
+      "motion": { "preset": "archivalKenBurns", "zoomStart": 1.0, "zoomEnd": 1.07, "panX": 0, "panY": -2 }
+    },
+    {
+      "id": "clipping_email_claim",
+      "startFrame": 282,
+      "endFrame": 418,
+      "type": "newspaper_card",
+      "source": "UMASS AMHERST — FEB 9, 2004",
+      "headline": "FALSE FAMILY EMERGENCY",
+      "quote": "Emailed professors about a week off for a death in the family that never happened.",
+      "highlightPhrase": "death in the family",
+      "motion": { "preset": "clippingReveal", "highlightStartOffset": 14, "sweepFrames": 24 }
+    },
+    {
+      "id": "clipping_atm",
+      "startFrame": 418,
+      "endFrame": 712,
+      "type": "archival_img",
+      "asset": "maura_murray_atm.jpg",
+      "metaTiles": [
+        { "label": "ATM", "value": "$280 CASH" },
+        { "label": "LAST CELL", "value": "4:37 PM" }
+      ],
+      "motion": { "preset": "archivalKenBurns", "zoomStart": 1.02, "zoomEnd": 1.12, "panX": 2, "panY": -2 }
+    },
+    {
+      "id": "clipping_refused_help",
+      "startFrame": 712,
+      "endFrame": 1178,
+      "type": "newspaper_card",
+      "source": "WITNESS ACCOUNT — 7:27 PM",
+      "headline": "REFUSED ASSISTANCE",
+      "quote": "Reportedly told passing bus driver Butch Atwood she had already called AAA.",
+      "highlightPhrase": "unreliable cell service",
+      "stampText": "7:27 PM",
+      "revealCueText": "unreliable",
+      "revealFrame": 1087,
+      "motion": { "preset": "clippingReveal", "highlightStartOffset": 16, "sweepFrames": 26 }
+    },
+    {
+      "id": "clipping_locked_car",
+      "startFrame": 1178,
+      "endFrame": 1484,
+      "type": "newspaper_card",
+      "source": "HAVERHILL PD — 7:46 PM",
+      "headline": "LOCKED & ABANDONED",
+      "quote": "Airbags deployed, red stains inside, and a rag discovered stuffed in the muffler.",
+      "highlightPhrase": "rag discovered stuffed in the muffler",
+      "stampText": "7:46 PM",
+      "revealCueText": "rag",
+      "revealFrame": 1355,
+      "motion": { "preset": "clippingReveal", "highlightStartOffset": 14, "sweepFrames": 26 }
+    },
+    {
+      "id": "clipping_route_map",
+      "startFrame": 1484,
+      "endFrame": 1612,
+      "type": "archival_img",
+      "asset": "route_112_map.png",
+      "metaTiles": [
+        { "label": "STATUS", "value": "COLD CASE" },
+        { "label": "MISSING", "value": "22 YEARS" }
+      ],
+      "motion": { "preset": "archivalKenBurns", "zoomStart": 1.0, "zoomEnd": 1.1, "panX": -2, "panY": 2 }
+    },
+    {
+      "id": "outro_loop",
+      "startFrame": 1612,
+      "endFrame": 1730,
+      "type": "archival_img",
+      "asset": "maura_murray_atm.jpg",
+      "stampText": "22 YEARS",
+      "captionOverlay": "WHERE DID SHE GO AFTER 7:27 PM?",
+      "motion": { "preset": "evidencePulse", "zoomStart": 1.06, "zoomEnd": 1.13, "panX": -2, "panY": 0 }
+    }
+  ]
+}
